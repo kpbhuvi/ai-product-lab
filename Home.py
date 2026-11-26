@@ -32,7 +32,7 @@ with col3:
     st.markdown("### 📚 RAG Knowledge Assistant")
     st.write(
         "Upload documents and ask questions. Answers are grounded strictly in "
-        "the docs, with citations back to the source chunk (TF-IDF retrieval)."
+        "the docs, with citations back to the source chunk (semantic embeddings or TF-IDF retrieval)."
     )
     st.page_link("pages/3_RAG_Knowledge_Assistant.py", label="Open RAG Assistant →", use_container_width=True)
 

@@ -57,10 +57,11 @@ def chat_completion(system_prompt: str, user_prompt: str, max_tokens: int = 3000
     client = anthropic.Anthropic(api_key=api_key)
     model = _get_config("ANTHROPIC_MODEL", DEFAULT_MODEL)
 
+    # `temperature` is accepted by chat_completion() for API compatibility but is
+    # not forwarded: current Anthropic SDK versions reject it on messages.create().
     message = client.messages.create(
         model=model,
         max_tokens=max_tokens,
-        temperature=temperature,
         system=system_prompt,
         messages=[{"role": "user", "content": user_prompt}],
     )

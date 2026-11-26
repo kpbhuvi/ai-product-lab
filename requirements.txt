@@ -9,3 +9,4 @@ pandas>=2.2
 pytest>=8.0
 plotly>=5.20
 numpy>=1.26
+fastembed>=0.3

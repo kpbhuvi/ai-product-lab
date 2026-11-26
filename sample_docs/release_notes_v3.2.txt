@@ -1,0 +1,26 @@
+LUMEN WORKSPACE - RELEASE NOTES
+Version 3.2 - Released March 12, 2026
+
+HIGHLIGHTS
+1. Smart Search (Business and Enterprise plans). Search now understands meaning, not just keywords. Searching "budget approval" also finds a task titled "Get finance sign-off". Smart Search covers tasks, docs and comments and respects each person's permissions.
+2. Offline mode for iOS and Android. You can view and edit assigned tasks without a connection; changes sync when you reconnect.
+3. Bulk edit. Select up to 500 tasks at once to change assignee, status, labels or due date.
+4. SCIM provisioning for Okta and Microsoft Entra ID (formerly Azure AD), so IT teams can create and deactivate users automatically. Enterprise plan only.
+
+IMPROVEMENTS
+- Dashboards load about 40% faster on workspaces with more than 10,000 tasks.
+- CSV exports now use the workspace timezone instead of UTC.
+- Comment threads can be collapsed.
+
+BUG FIXES
+- Fixed a login loop on Safari 17 when third-party cookies were blocked.
+- Fixed duplicated notifications when a task was assigned and commented on within the same minute.
+- Fixed an issue where archived projects still appeared in the sidebar search.
+
+DEPRECATIONS
+- The legacy REST API v1 will stop working on September 30, 2026. Migrate to API v2; the migration guide is in the developer portal.
+- Webhook signatures now use the header X-Lumen-Signature-256. The old X-Lumen-Signature header is still sent until September 30, 2026.
+
+KNOWN ISSUES
+- Offline mode does not sync attachments larger than 25 MB. Those files upload once the device is back online and on Wi-Fi.
+- Smart Search results can take up to 10 minutes to reflect brand-new tasks.
